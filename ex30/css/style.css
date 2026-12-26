@@ -1,0 +1,142 @@
+﻿:root {
+  --sidebar-width: 230px;
+  --progress-height: 6px;
+  --color-primary: #0d6efd;
+  --color-success: #198754;
+  --color-warning: #ffc107;
+  --color-danger: #dc3545;
+  --color-info: #0dcaf0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  color: #212529;
+}
+
+.sidebar {
+  flex: 0 0 var(--sidebar-width);
+  width: var(--sidebar-width);
+  min-height: 100vh;
+  background-color: #171a1d;
+}
+
+.sidebar h1 {
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+}
+
+.sidebar .nav-link {
+  display: flex;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.375rem;
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link:focus-visible {
+  color: #fff;
+  background-color: rgb(255 255 255 / 10%);
+}
+
+.sidebar .nav-link.active:hover {
+  background-color: var(--color-primary);
+}
+
+.main-content {
+  min-width: 0;
+}
+
+.progress {
+  height: var(--progress-height);
+}
+
+.progress-bar.theme-primary,
+.badge.theme-primary,
+.btn-solid.theme-primary {
+  background-color: var(--color-primary);
+}
+
+.progress-bar.theme-success,
+.badge.theme-success {
+  background-color: var(--color-success);
+}
+
+.progress-bar.theme-warning,
+.badge.theme-warning {
+  background-color: var(--color-warning);
+}
+
+.progress-bar.theme-danger {
+  background-color: var(--color-danger);
+}
+
+.badge.theme-info {
+  background-color: var(--color-info);
+  color: #14212a;
+}
+
+.fg-primary {
+  color: var(--color-primary);
+}
+
+.fg-success {
+  color: var(--color-success);
+}
+
+.fg-warning {
+  color: #c58b00;
+}
+
+.fg-danger {
+  color: var(--color-danger);
+}
+
+@media (max-width: 767.98px) {
+  .row.g-0.min-vh-100 {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: 0;
+    padding: 1rem !important;
+  }
+
+  .sidebar h1 {
+    margin-bottom: 0;
+  }
+
+  .sidebar .nav {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    margin-top: 0.75rem !important;
+  }
+
+  .sidebar .nav-item {
+    flex: 1 1 auto;
+  }
+
+  .sidebar .nav-link {
+    justify-content: center !important;
+    text-align: center;
+  }
+
+  .main-content {
+    padding: 1.25rem !important;
+  }
+
+  .main-content header {
+    align-items: flex-start !important;
+  }
+}
+
+@media (max-width: 420px) {
+  .main-content header {
+    flex-direction: column;
+  }
+}
