@@ -1,1 +1,49 @@
-<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tờ lịch vạn niên</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script><body><main class="calendar"><h1 class="sr-only">Lịch vạn niên</h1><section class="page" aria-label="Ngày được chọn"><p id="year" class="year"></p><p id="month" class="month"></p><p id="day" class="day"></p><p id="weekday" class="weekday"></p></section><p id="greeting" class="greeting" aria-live="polite"></p><form id="date-form"><label>Ngày<input name="day" type="number" min="1" max="31" required></label><label>Tháng<input name="month" type="number" min="1" max="12" required></label><label>Năm<input name="year" type="number" min="1" max="9999" required></label><button>In lịch</button></form></main></body></html>
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+      Tờ lịch vạn niên
+    </title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer>
+    </script>
+  </head>
+  <body>
+    <main class="calendar">
+      <h1 class="sr-only">
+        Lịch vạn niên
+      </h1>
+      <section class="page" aria-label="Ngày được chọn">
+        <p id="year" class="year">
+        </p>
+        <p id="month" class="month">
+        </p>
+        <p id="day" class="day">
+        </p>
+        <p id="weekday" class="weekday">
+        </p>
+      </section>
+      <p id="greeting" class="greeting" aria-live="polite">
+      </p>
+      <form id="date-form">
+        <label>
+          Ngày
+          <input name="day" type="number" min="1" max="31" required>
+        </label>
+        <label>
+          Tháng
+          <input name="month" type="number" min="1" max="12" required>
+        </label>
+        <label>
+          Năm
+          <input name="year" type="number" min="1" max="9999" required>
+        </label>
+        <button>
+          In lịch
+        </button>
+      </form>
+    </main>
+  </body>
+</html>
