@@ -21,34 +21,26 @@
             Đăng ký Câu lạc bộ Lập trình Web
           </h1>
         </header>
-        <form id="club" class="card-body row g-3">
-          <label class="form-field md:col-6">
+        <form id="club" class="card-body row g-3" action="#" method="post">
+          <label class="form-field">
             <span>Họ và tên</span>
-            <input class="form-control" id="hoTen" placeholder="Nguyễn Văn A" required>
+            <input class="form-control" id="hoTen" name="hoTen" type="text" autocomplete="name" placeholder="Nguyễn Văn A" required>
           </label>
-          <label class="form-field md:col-6">
+          <label class="form-field">
             <span>Mã sinh viên</span>
-            <input class="form-control" id="maSv" placeholder="2251172001" required>
+            <input class="form-control" id="maSv" name="maSv" type="text" inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" placeholder="2251172001" required>
           </label>
-          <label class="form-field md:col-6">
+          <label class="form-field">
             <span>Email</span>
-            <input class="form-control" id="email" type="email" placeholder="sv@tlu.edu.vn" required>
+            <input class="form-control" id="email" name="email" type="email" autocomplete="email" placeholder="sv@tlu.edu.vn" required>
           </label>
-          <label class="form-field md:col-6">
+          <label class="form-field">
             <span>Lớp</span>
-            <select class="form-control" id="lop">
-              <option>
-                64KTPM1
-              </option>
-              <option>
-                64KTPM2
-              </option>
-              <option>
-                64CNTT1
-              </option>
-              <option>
-                64HTTT1
-              </option>
+            <select class="form-control" id="lop" name="lop" required>
+              <option value="64KTPM1">64KTPM1</option>
+              <option value="64KTPM2">64KTPM2</option>
+              <option value="64CNTT1">64CNTT1</option>
+              <option value="64HTTT1">64HTTT1</option>
             </select>
           </label>
           <fieldset class="form-field full">
@@ -57,27 +49,26 @@
             </legend>
             <div class="choices">
               <label>
-                <input type="radio" name="skill" checked>
+                <input type="radio" name="skill" value="HTML-CSS" checked>
                 HTML5 / CSS3
               </label>
               <label>
-                <input type="radio" name="skill">
+                <input type="radio" name="skill" value="JavaScript">
                 JavaScript
               </label>
               <label>
-                <input type="radio" name="skill">
+                <input type="radio" name="skill" value="Bootstrap">
                 Bootstrap 6
               </label>
             </div>
           </fieldset>
           <label class="form-field full">
             <span>Mục tiêu tham gia</span>
-            <textarea class="form-control" rows="3" placeholder="Giới thiệu ngắn gọn về bản thân...">
-            </textarea>
+            <textarea class="form-control" id="mucTieu" name="mucTieu" rows="3" maxlength="500" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
           </label>
           <label class="form-field full">
             <span>
-            <input id="commit" type="checkbox" required>
+            <input id="commit" name="consent" type="checkbox" value="yes" required>
             Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</span>
           </label>
           <div class="actions full">
