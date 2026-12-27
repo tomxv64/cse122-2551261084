@@ -1,7 +1,11 @@
 :root {
+  --color-fff: #fff;
+}
+
+:root {
   font: 16px Georgia,serif;
   color: #29251d;
-  background: #fff;
+  background: var(--color-fff);
 }
 * {
   box-sizing: border-box;
@@ -31,7 +35,7 @@ h1 {
   margin: 0 0 10px;
   color: #c9a227;
   font-size: 28px;
-  text-shadow: 1px 1px #fff,2px 2px 4px #0004;
+  text-shadow: 1px 1px var(--color-fff),2px 2px 4px #0004;
 }
 .copy {
   border: 2px dashed #e07b00;

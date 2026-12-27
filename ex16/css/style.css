@@ -1,4 +1,9 @@
 :root {
+  --color-fff: #fff;
+  --color-6d28d9: #6d28d9;
+}
+
+:root {
   font: 16px Arial,sans-serif;
   color: #18202b;
   background: #edf1f7;
@@ -15,14 +20,14 @@ body {
 }
 .todo {
   width: min(600px,100%);
-  background: #fff;
+  background: var(--color-fff);
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 14px 34px #0002;
 }
 header {
-  background: #6d28d9;
-  color: #fff;
+  background: var(--color-6d28d9);
+  color: var(--color-fff);
   padding: 18px 24px;
 }
 h1 {
@@ -50,8 +55,8 @@ form input {
 form button {
   border: 0;
   border-radius: 7px;
-  background: #6d28d9;
-  color: #fff;
+  background: var(--color-6d28d9);
+  color: var(--color-fff);
   padding: 0 22px;
   font: inherit;
   cursor: pointer;
@@ -71,7 +76,7 @@ ul {
 .task input {
   width: 20px;
   height: 20px;
-  accent-color: #6d28d9;
+  accent-color: var(--color-6d28d9);
 }
 .task span {
   flex: 1;

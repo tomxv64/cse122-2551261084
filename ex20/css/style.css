@@ -1,6 +1,10 @@
 :root {
+  --color-e5e7eb: #e5e7eb;
+}
+
+:root {
   font: 14px Arial,sans-serif;
-  color: #e5e7eb;
+  color: var(--color-e5e7eb);
   background: #1c2226;
 }
 * {
@@ -56,7 +60,7 @@
 .buttons button {
   background: #273238;
   border: 1px solid #35434a;
-  color: #e5e7eb;
+  color: var(--color-e5e7eb);
   border-radius: 7px;
   padding: 8px 12px;
   cursor: pointer;

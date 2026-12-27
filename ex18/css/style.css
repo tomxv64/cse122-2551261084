@@ -1,4 +1,9 @@
 :root {
+  --color-e65100: #e65100;
+  --color-2e7d32: #2e7d32;
+}
+
+:root {
   font: 15px Georgia,serif;
   color: #27231f;
   background: #fffdfa;
@@ -16,7 +21,7 @@ main {
 }
 h1 {
   font-size: 30px;
-  color: #e65100;
+  color: var(--color-e65100);
   margin: 0 0 18px;
 }
 h1 span {
@@ -36,7 +41,7 @@ h1 span {
 }
 .story p:first-child::first-letter {
   float: left;
-  color: #e65100;
+  color: var(--color-e65100);
   font-size: 3rem;
   line-height: .8;
   padding: 5px 4px 0 0;
@@ -51,13 +56,13 @@ h1 span {
 aside {
   margin-top: 20px;
   padding: 16px 20px;
-  border: 2px solid #2e7d32;
+  border: 2px solid var(--color-2e7d32);
   border-radius: 8px;
   background: #f4fbf4;
 }
 aside h2 {
   margin: 0 0 8px;
-  color: #2e7d32;
+  color: var(--color-2e7d32);
   font-size: 18px;
   font-style: italic;
 }

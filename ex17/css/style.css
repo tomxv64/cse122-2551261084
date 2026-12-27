@@ -1,7 +1,15 @@
 :root {
+  --color-fff7ed: #fff7ed;
+  --color-fff: #fff;
+  --color-c2410c: #c2410c;
+  --color-16a34a: #16a34a;
+  --color-dc2626: #dc2626;
+}
+
+:root {
   font: 15px Arial,sans-serif;
   color: #374151;
-  background: #fff7ed;
+  background: var(--color-fff7ed);
 }
 * {
   box-sizing: border-box;
@@ -15,11 +23,11 @@ body {
 }
 main {
   width: min(600px,100%);
-  background: #fff7ed;
+  background: var(--color-fff7ed);
   padding: 12px;
 }
 form {
-  background: #fff;
+  background: var(--color-fff);
   border: 1px solid #fed7aa;
   border-radius: 12px;
   padding: 26px;
@@ -27,7 +35,7 @@ form {
 }
 h1 {
   font-size: 24px;
-  color: #c2410c;
+  color: var(--color-c2410c);
   margin: 0 0 4px;
 }
 form>p {
@@ -47,33 +55,33 @@ input {
   font: inherit;
 }
 input.ok {
-  border-color: #16a34a;
-  background: #fff;
+  border-color: var(--color-16a34a);
+  background: var(--color-fff);
 }
 input.error {
-  border-color: #dc2626;
+  border-color: var(--color-dc2626);
   background: #fef2f2;
 }
 small {
   min-height: 17px;
   font-weight: 400;
-  color: #dc2626;
+  color: var(--color-dc2626);
 }
 label:has(input.ok) small {
-  color: #16a34a;
+  color: var(--color-16a34a);
 }
 button {
   width: 100%;
   padding: 12px;
   border: 0;
   border-radius: 8px;
-  background: #c2410c;
-  color: #fff;
+  background: var(--color-c2410c);
+  color: var(--color-fff);
   font: inherit;
   cursor: pointer;
 }
 .success {
-  color: #16a34a;
+  color: var(--color-16a34a);
   font-weight: 600;
   margin-top: 14px;
 }

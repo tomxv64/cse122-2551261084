@@ -1,7 +1,11 @@
 :root {
+  --color-fff: #fff;
+}
+
+:root {
   font: 16px Arial,sans-serif;
   background: #e9edf2;
-  color: #fff;
+  color: var(--color-fff);
 }
 * {
   box-sizing: border-box;
@@ -55,7 +59,7 @@ body {
   border: 0;
   border-radius: 8px;
   background: #25313f;
-  color: #fff;
+  color: var(--color-fff);
   font: 600 18px Arial;
   cursor: pointer;
 }
