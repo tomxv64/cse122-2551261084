@@ -1,3 +1,7 @@
+:root {
+  --color-0b3d5c: #0b3d5c;
+}
+
 body{
     background: linear-gradient(180deg, #7ec8e3,#0a5c8a);
     min-height: 100vh ;
@@ -14,7 +18,7 @@ body{
     box-shadow: 10px 15px 30px rgba(0, 0, 0, 0.55);
 }
 .sapo{
-    background-color: #0b3d5c;
+    background-color: var(--color-0b3d5c);
     color: #FFFFFF;
     font-style: italic;
     padding: 14px 18px ;
@@ -28,13 +32,13 @@ img{
     border-radius: 8px;
 }
 h1{
-    color: #0b3d5c;
+    color: var(--color-0b3d5c);
 }
 p{
     text-align: justify;
 }
 p.thanbai::first-letter{
-    color :#0b3d5c;
+    color :var(--color-0b3d5c);
     font-size: 3rem;
     font-weight: bold;
     float: left ;
