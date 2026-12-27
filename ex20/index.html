@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Thử nghiệm các bộ lọc hình ảnh bằng CSS.">
+    <title>Thử nghiệm CSS Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <main class="lab" aria-labelledby="page-title">
+      <h1 id="page-title">Thử nghiệm CSS Filter</h1>
+      <section class="show" aria-labelledby="preview-title">
+        <img id="preview-image" src="images/hoahong.svg" alt="Hoa hồng minh họa để xem hiệu ứng bộ lọc">
+        <h2 id="preview-title">Ảnh xem trước</h2>
+        <p id="filter-status" aria-live="polite">Bộ lọc hiện tại: nguyên bản</p>
+      </section>
+      <section class="buttons" aria-label="Chọn bộ lọc ảnh">
+        <button type="button" class="active" data-filter="none" aria-pressed="true">Nguyên bản</button>
+        <button type="button" data-filter="grayscale(1)" aria-pressed="false">Trắng đen</button>
+        <button type="button" data-filter="sepia(1)" aria-pressed="false">Sepia</button>
+        <button type="button" data-filter="saturate(2)" aria-pressed="false">Tăng màu</button>
+        <button type="button" data-filter="blur(2px)" aria-pressed="false">Mờ</button>
+        <button type="button" data-filter="contrast(1.5)" aria-pressed="false">Tương phản</button>
+        <button type="button" data-filter="invert(1)" aria-pressed="false">Đảo màu</button>
+      </section>
+    </main>
+  </body>
+</html>

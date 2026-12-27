@@ -33,7 +33,13 @@
   object-fit: cover;
   border-radius: 8px;
 }
-.show h1 {
+.lab > h1 {
+  margin: 0 0 16px;
+  color: #f3f4f6;
+  font-size: 1.5rem;
+  text-align: center;
+}
+.show h2 {
   margin: 12px 0 0;
   font-size: 22px;
   font-style: italic;
