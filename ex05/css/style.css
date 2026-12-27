@@ -32,3 +32,7 @@ h1{
 img{
     width: 100%;
 }
+@media (max-width: 640px) {
+    .bo-cuc-2-cot { grid-template-columns: 1fr; gap: 16px; }
+    .bo-cuc-2-cot > img { width: min(100%, 320px); margin: 0 auto; }
+}

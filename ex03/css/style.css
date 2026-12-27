@@ -1,14 +1,14 @@
 body{
     background: linear-gradient(180deg, #7ec8e3,#0a5c8a);
-    min-height: 100vh ;
+    min-height: 100vh;
     text-align: center;
     display: flex;
-    justify-self: center;
+    justify-content: center;
     align-items: center;
 }
 .baiviet{
     background-color: rgba(255,255,255,0.95);
-    width: 700px;
+    width: min(700px, calc(100% - 24px));
     border-radius: 10px;
     padding: 28px;
     box-shadow: 10px 15px 30px rgba(0, 0, 0, 0.55);
@@ -17,7 +17,7 @@ body{
     background-color: #0b3d5c;
     color: #FFFFFF;
     font-style: italic;
-    padding: 14px 18px ;
+    padding: 14px 18px;
     border-radius: 6px;
 }
 img{
@@ -25,6 +25,8 @@ img{
     
     width: 200px;
     margin-left: 20px;
+    max-width: 42%;
+    height: auto;
     border-radius: 8px;
 }
 h1{
@@ -34,10 +36,15 @@ p{
     text-align: justify;
 }
 p.thanbai::first-letter{
-    color :#0b3d5c;
+    color: #0b3d5c;
     font-size: 3rem;
     font-weight: bold;
-    float: left ;
+    float: left;
     line-height: 0.85;
     padding: 0.1rem 0.4rem 0 0;
+}
+@media (max-width: 640px) {
+    body { padding: 12px; }
+    .baiviet { width: 100%; padding: 18px; }
+    img { float: none; display: block; width: min(100%, 420px); max-width: 100%; margin: 0 auto 16px; }
 }

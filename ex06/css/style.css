@@ -37,3 +37,9 @@ thead{
 th ,td{
     border-bottom: 1px solid #E0D6C2;
 }
+@media (max-width: 640px) {
+    body { padding: 12px; }
+    .bocuc { grid-template-columns: 1fr; gap: 16px; }
+    .bocuc > img { width: min(100%, 320px); margin: 0 auto; }
+    table { font-size: 15px; }
+}

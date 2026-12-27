@@ -59,3 +59,8 @@ p::first-letter {
     font-size: 15px;
     margin: 16px 0;
 }
+@media (max-width: 560px) {
+    body { padding: 12px; }
+    .anh-banner { height: clamp(180px, 45vw, 240px); }
+    h1 { font-size: 22px; }
+}

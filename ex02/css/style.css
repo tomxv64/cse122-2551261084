@@ -35,3 +35,9 @@ body {
   margin-top: 0;
   margin-bottom: 14px;
 }
+* { box-sizing: border-box; }
+@media (max-width: 600px) {
+  body { padding: 12px; }
+  .banner { padding: 20px; }
+  .anh-noi { float: none; display: block; width: min(100%, 320px); margin: 0 auto 16px; }
+}
