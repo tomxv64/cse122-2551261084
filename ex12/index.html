@@ -2,47 +2,37 @@
 <html lang="vi">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>
-      Tờ lịch vạn niên
-    </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Chọn ngày để xem thứ, tháng và lời chào tương ứng.">
+    <title>Tờ lịch vạn niên</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer>
-    </script>
+    <script src="js/script.js" defer></script>
   </head>
   <body>
-    <main class="calendar">
-      <h1 class="sr-only">
-        Lịch vạn niên
-      </h1>
-      <section class="page" aria-label="Ngày được chọn">
-        <p id="year" class="year">
-        </p>
-        <p id="month" class="month">
-        </p>
-        <p id="day" class="day">
-        </p>
-        <p id="weekday" class="weekday">
-        </p>
+    <main class="calendar" aria-labelledby="page-title">
+      <h1 id="page-title" class="sr-only">Lịch vạn niên</h1>
+      <section class="page" aria-labelledby="weekday">
+        <p id="year" class="year"></p>
+        <p id="month" class="month"></p>
+        <p id="day" class="day"></p>
+        <p id="weekday" class="weekday"></p>
       </section>
-      <p id="greeting" class="greeting" aria-live="polite">
-      </p>
-      <form id="date-form">
-        <label>
-          Ngày
-          <input name="day" type="number" min="1" max="31" required>
-        </label>
-        <label>
-          Tháng
-          <input name="month" type="number" min="1" max="12" required>
-        </label>
-        <label>
-          Năm
-          <input name="year" type="number" min="1" max="9999" required>
-        </label>
-        <button>
-          In lịch
-        </button>
+      <p id="greeting" class="greeting" aria-live="polite"></p>
+      <form id="date-form" novalidate>
+        <div class="field">
+          <label for="day-input">Ngày</label>
+          <input id="day-input" name="day" type="number" min="1" max="31" step="1" inputmode="numeric" required>
+        </div>
+        <div class="field">
+          <label for="month-input">Tháng</label>
+          <input id="month-input" name="month" type="number" min="1" max="12" step="1" inputmode="numeric" required>
+        </div>
+        <div class="field">
+          <label for="year-input">Năm</label>
+          <input id="year-input" name="year" type="number" min="1" max="9999" step="1" inputmode="numeric" required>
+        </div>
+        <button type="submit">In lịch</button>
+        <p id="date-error" class="date-error" role="alert" aria-live="assertive"></p>
       </form>
     </main>
   </body>
