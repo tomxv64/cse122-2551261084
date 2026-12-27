@@ -1,4 +1,9 @@
 :root {
+  --color-fff: #fff;
+  --color-00a95c: #00a95c;
+}
+
+:root {
   font: 14px Arial,sans-serif;
   color: #27313b;
   background: #f1f3f5;
@@ -18,15 +23,15 @@ body {
 .club-card {
   max-width: 720px;
   margin: auto;
-  background: #fff;
+  background: var(--color-fff);
   border: 1px solid #d6d9dd;
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 5px 16px #0001;
 }
 .card-header {
-  background: #00a95c;
-  color: #fff;
+  background: var(--color-00a95c);
+  color: var(--color-fff);
   font-weight: 700;
   padding: 12px 16px;
 }
@@ -57,7 +62,7 @@ legend {
   border: 1px solid #cbd5e1;
   border-radius: 6px;
   font: inherit;
-  background: #fff;
+  background: var(--color-fff);
 }
 .choices {
   display: flex;
@@ -84,8 +89,8 @@ legend {
   color: #344054;
 }
 .success {
-  background: #00a95c;
-  color: #fff;
+  background: var(--color-00a95c);
+  color: var(--color-fff);
 }
 .alert {
   padding: 12px;

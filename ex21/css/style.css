@@ -1,4 +1,9 @@
 :root {
+  --color-c62828: #c62828;
+  --color-fff: #fff;
+}
+
+:root {
   font: 16px Arial,sans-serif;
   color: #202124;
   background: #f4f5f6;
@@ -21,8 +26,8 @@ body {
   display: flex;
   align-items: center;
   gap: 16px;
-  background: #c62828;
-  color: #fff;
+  background: var(--color-c62828);
+  color: var(--color-fff);
   padding: 16px 24px;
 }
 .banner h1 {
@@ -33,34 +38,34 @@ body {
   width: 54px;
   height: 54px;
   border-radius: 50%;
-  background: #fff;
-  color: #c62828;
+  background: var(--color-fff);
+  color: var(--color-c62828);
   display: grid;
   place-items: center;
   font-weight: bold;
 }
 .menu {
   grid-area: menu;
-  background: linear-gradient(#c62828,#8f0000);
+  background: linear-gradient(var(--color-c62828),#8f0000);
   display: flex;
   flex-direction: column;
 }
 .menu a {
   padding: 16px;
-  color: #fff;
+  color: var(--color-fff);
   text-decoration: none;
-  border-bottom: 1px solid #ffffff35;
+  border-bottom: 1px solid var(--color-fff)fff35;
   font-size: 14px;
 }
 .menu a:hover {
-  background: #ffffff20;
+  background: var(--color-fff)fff20;
 }
 .content {
   grid-area: main;
   padding: 22px;
 }
 .content h2 {
-  color: #c62828;
+  color: var(--color-c62828);
   margin: 0 0 12px;
 }
 .topics {

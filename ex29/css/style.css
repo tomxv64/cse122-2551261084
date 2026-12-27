@@ -1,4 +1,10 @@
 :root {
+  --color-fff: #fff;
+  --color-0d6efd: #0d6efd;
+  --color-d3d9df: #d3d9df;
+}
+
+:root {
   font: 14px Arial,sans-serif;
   color: #212529;
   background: #f1f3f5;
@@ -15,7 +21,7 @@ body {
   margin: auto;
 }
 .card {
-  background: #fff;
+  background: var(--color-fff);
   border: 1px solid #d5dce3;
   border-radius: 8px;
   box-shadow: 0 2px 8px #0001;
@@ -37,8 +43,8 @@ h1 {
 .badge {
   border-radius: 999px;
   padding: 6px 14px;
-  background: #0d6efd;
-  color: #fff;
+  background: var(--color-0d6efd);
+  color: var(--color-fff);
   font-size: 12px;
 }
 .table-responsive {
@@ -58,7 +64,7 @@ th,td {
 }
 thead {
   background: #16191d;
-  color: #fff;
+  color: var(--color-fff);
 }
 tbody tr:nth-child(odd) {
   background: #f2f2f2;
@@ -70,7 +76,7 @@ tbody tr:hover {
   border-radius: 999px;
   padding: 3px 9px;
   background: #16a34a;
-  color: #fff;
+  color: var(--color-fff);
   font-weight: 700;
   font-size: 11px;
 }
@@ -86,19 +92,19 @@ tbody tr:hover {
   margin: 16px 0 0;
 }
 .pagination button {
-  border: 1px solid #d3d9df;
+  border: 1px solid var(--color-d3d9df);
   border-right: 0;
   padding: 7px 11px;
-  background: #fff;
-  color: #0d6efd;
+  background: var(--color-fff);
+  color: var(--color-0d6efd);
   cursor: pointer;
 }
 .pagination li:last-child button {
-  border-right: 1px solid #d3d9df;
+  border-right: 1px solid var(--color-d3d9df);
 }
 .pagination button.active {
-  background: #0d6efd;
-  color: #fff;
+  background: var(--color-0d6efd);
+  color: var(--color-fff);
 }
 .pagination button:disabled {
   background: #eee;

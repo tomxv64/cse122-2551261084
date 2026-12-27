@@ -1,4 +1,11 @@
 :root {
+  --color-fff: #fff;
+  --color-0001: #0001;
+  --color-64748b: #64748b;
+  --color-0d6efd: #0d6efd;
+}
+
+:root {
   font: 16px Arial,sans-serif;
 }
 * {
@@ -19,15 +26,15 @@ body {
   min-height: 48px;
 }
 .navbar-brand {
-  color: #fff;
+  color: var(--color-fff);
   text-decoration: none;
   font-size: 14px;
 }
 .navbar-toggler {
   display: none;
   background: transparent;
-  border: 1px solid #ffffff66;
-  color: #fff;
+  border: 1px solid var(--color-fff)fff66;
+  color: var(--color-fff);
 }
 .nav {
   display: flex;
@@ -37,7 +44,7 @@ body {
   padding: 0;
 }
 .nav-link {
-  color: #fff;
+  color: var(--color-fff);
   text-decoration: none;
   font-size: 13px;
 }
@@ -54,14 +61,14 @@ body {
   margin-bottom: 18px;
   background: white;
   border-radius: 8px;
-  box-shadow: 0 2px 8px #0001;
+  box-shadow: 0 2px 8px var(--color-0001);
 }
 .hero h1 {
   font-size: 34px;
   margin: 0 0 3px;
 }
 .hero p {
-  color: #64748b;
+  color: var(--color-64748b);
   font-size: 13px;
   margin: 0;
 }
@@ -74,11 +81,11 @@ body {
   height: 100%;
   display: flex;
   flex-direction: column;
-  background: #fff;
+  background: var(--color-fff);
   border: 1px solid #ddd;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 2px 5px #0001;
+  box-shadow: 0 2px 5px var(--color-0001);
 }
 .card-img-top {
   display: block;
@@ -99,13 +106,13 @@ body {
 .card p {
   font-size: 13px;
   line-height: 1.4;
-  color: #64748b;
+  color: var(--color-64748b);
   flex: 1;
 }
 .btn {
   align-self: flex-start;
-  border: 1px solid #0d6efd;
-  color: #0d6efd;
+  border: 1px solid var(--color-0d6efd);
+  color: var(--color-0d6efd);
   border-radius: 5px;
   padding: 5px 9px;
   text-decoration: none;
@@ -114,7 +121,7 @@ body {
 footer {
   padding: 14px;
   background: #000;
-  color: #fff;
+  color: var(--color-fff);
   text-align: center;
   font-size: 12px;
 }
@@ -138,7 +145,7 @@ footer {
     right: 0;
     width: min(300px,85vw);
     height: 100vh;
-    background: #fff;
+    background: var(--color-fff);
     color: #222;
     padding: 20px;
     box-shadow: -8px 0 24px #0003;
