@@ -11,7 +11,7 @@ const places = [
   },
   {
     name: "Thác Bản Giốc",
-    description: "Thác nước nổi tiếng nằm ở tỉnh Cao Bằng.",
+    description: "Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.",
     image: "images/3-thac-ban-gioc.svg",
   },
   {
@@ -21,12 +21,12 @@ const places = [
   },
   {
     name: "Đồng bằng sông Cửu Long",
-    description: "Vùng sông nước và miệt vườn trù phú ở miền Nam.",
+    description: "Vựa lúa, miệt vườn sông nước trù phú miền Nam.",
     image: "images/5-mekong.svg",
   },
   {
     name: "Động Phong Nha",
-    description: "Hệ thống hang động nổi tiếng ở Quảng Bình.",
+    description: "Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.",
     image: "images/6-phong-nha.svg",
   },
 ];
