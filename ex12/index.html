@@ -12,12 +12,12 @@
     <main class="calendar" aria-labelledby="page-title">
       <h1 id="page-title" class="sr-only">Lịch vạn niên</h1>
       <section class="page" aria-labelledby="weekday">
-        <p id="year" class="year"></p>
-        <p id="month" class="month"></p>
-        <p id="day" class="day"></p>
-        <p id="weekday" class="weekday"></p>
+        <p id="year" class="year">—</p>
+        <p id="month" class="month">—</p>
+        <p id="day" class="day">—</p>
+        <p id="weekday" class="weekday">Bật JavaScript để xem thứ</p>
       </section>
-      <p id="greeting" class="greeting" aria-live="polite"></p>
+      <p id="greeting" class="greeting" aria-live="polite">Chào bạn!</p>
       <form id="date-form" novalidate>
         <div class="field">
           <label for="day-input">Ngày</label>
@@ -33,6 +33,7 @@
         </div>
         <button type="submit">In lịch</button>
         <p id="date-error" class="date-error" role="alert" aria-live="assertive"></p>
+        <noscript><p class="date-error">Lịch cần JavaScript để cập nhật ngày và kiểm tra dữ liệu.</p></noscript>
       </form>
     </main>
       <script src="js/script.js"></script>

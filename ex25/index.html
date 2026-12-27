@@ -15,7 +15,7 @@
         <a class="navbar-brand fw-bold" href="#home">
           CSE.TLU Travel
         </a>
-        <button class="btn btn-icon navbar-toggler" type="button" aria-label="Mở menu">
+        <button class="btn btn-icon navbar-toggler" type="button" aria-label="Mở menu" aria-controls="menu" aria-expanded="false">
           <span class="navbar-toggler-icon">☰</span>
         </button>
         <div class="drawer drawer-end" id="menu">
@@ -108,8 +108,26 @@
     <footer id="contact">
       © 2026 CSE.TLU · Bootstrap 6
     </footer>
-    <script type="module">
-      const t=document.querySelector('.navbar-toggler'),m=document.querySelector('#menu'),c=document.querySelector('.btn-close');t.addEventListener('click',()=>m.classList.toggle('open'));c.addEventListener('click',()=>m.classList.remove('open'));
+    <script>
+      const menuToggle = document.querySelector(".navbar-toggler");
+      const menu = document.querySelector("#menu");
+      const closeButton = document.querySelector(".btn-close");
+
+      document.body.classList.add("js-ready");
+
+      function setMenuOpen(isOpen) {
+        menu.classList.toggle("open", isOpen);
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+      }
+
+      menuToggle.addEventListener("click", () => {
+        setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true");
+      });
+
+      closeButton.addEventListener("click", () => setMenuOpen(false));
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") setMenuOpen(false);
+      });
     </script>
   </body>
 </html>

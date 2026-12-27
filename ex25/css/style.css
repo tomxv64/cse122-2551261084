@@ -126,10 +126,12 @@ footer {
 }
 @media(max-width:1023px) {
   .navbar-toggler {
+    display: none;
+  }
+  body.js-ready .navbar-toggler {
     display: block;
   }
   .drawer {
-    display: none;
     position: fixed;
     z-index: 10;
     top: 0;
@@ -141,7 +143,10 @@ footer {
     padding: 20px;
     box-shadow: -8px 0 24px #0003;
   }
-  .drawer.open {
+  body.js-ready .drawer {
+    display: none;
+  }
+  body.js-ready .drawer.open {
     display: block;
   }
   .drawer-header {
